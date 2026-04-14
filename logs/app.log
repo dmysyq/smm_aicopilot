@@ -1,0 +1,45 @@
+2026-04-13 21:17:40.290 | WARNING  | app.logging_setup:emit:11 - Файл .env не найден. Использован doc_2026-04-13_18-55-02.env. Рекомендуется переименовать его в .env.
+2026-04-13 21:17:40.974 | INFO     | app.logging_setup:emit:11 - Bot started
+2026-04-13 21:17:40.975 | INFO     | app.logging_setup:emit:11 - Start polling
+2026-04-13 21:17:41.083 | INFO     | app.logging_setup:emit:11 - Run polling for bot @content1488bot id=8676184231 - 'Content Bot'
+2026-04-13 21:27:10.783 | INFO     | app.logging_setup:emit:11 - Polling stopped
+2026-04-13 21:27:10.784 | ERROR    | app.logging_setup:emit:11 - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-13 21:27:10.784 | WARNING  | app.logging_setup:emit:11 - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8676184231)
+2026-04-13 21:27:11.036 | INFO     | app.logging_setup:emit:11 - Polling stopped for bot @content1488bot id=8676184231 - 'Content Bot'
+2026-04-13 21:27:46.098 | WARNING  | app.logging_setup:emit:11 - Файл .env не найден. Использован doc_2026-04-13_18-55-02.env. Рекомендуется переименовать его в .env.
+2026-04-13 21:27:47.746 | INFO     | app.logging_setup:emit:11 - Bot started
+2026-04-13 21:27:47.747 | INFO     | app.logging_setup:emit:11 - Start polling
+2026-04-13 21:27:47.853 | INFO     | app.logging_setup:emit:11 - Run polling for bot @content1488bot id=8676184231 - 'Content Bot'
+2026-04-13 21:31:01.658 | INFO     | app.logging_setup:emit:11 - Polling stopped
+2026-04-13 21:31:01.658 | ERROR    | app.logging_setup:emit:11 - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-13 21:31:01.659 | WARNING  | app.logging_setup:emit:11 - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8676184231)
+2026-04-13 21:31:01.910 | INFO     | app.logging_setup:emit:11 - Polling stopped for bot @content1488bot id=8676184231 - 'Content Bot'
+2026-04-13 21:31:09.506 | INFO     | app.logging_setup:emit:11 - test_log_entry user_id=1
+2026-04-13 21:31:50.858 | INFO     | bootstrap | Logging initialized. File: logs\app.log
+2026-04-13 21:31:50.858 | INFO     | root | smoke_request user_id=42
+2026-04-13 21:31:50.858 | INFO     | request | incoming_message user_id=42 chat_id=42 text=hello
+2026-04-13 21:32:18.683 | INFO     | bootstrap | Logging initialized. File: C:\Users\denni\Documents\tgbot\logs\app.log
+2026-04-13 21:32:18.690 | WARNING  | root | Файл .env не найден. Использован doc_2026-04-13_18-55-02.env. Рекомендуется переименовать его в .env.
+2026-04-13 21:32:19.350 | INFO     | root | Bot started
+2026-04-13 21:32:19.350 | INFO     | aiogram.dispatcher | Start polling
+2026-04-13 21:32:19.798 | INFO     | aiogram.dispatcher | Run polling for bot @content1488bot id=8676184231 - 'Content Bot'
+2026-04-13 21:35:57.808 | INFO     | aiogram.dispatcher | Polling stopped
+2026-04-13 21:35:57.810 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-13 21:35:57.810 | WARNING  | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8676184231)
+2026-04-13 21:35:58.061 | INFO     | aiogram.dispatcher | Polling stopped for bot @content1488bot id=8676184231 - 'Content Bot'
+2026-04-13 21:36:05 | INFO     | bootstrap | Logging initialized. File: logs\app.log
+2026-04-13 21:36:05 | INFO     | root | incoming_message user_id=99 chat_id=99 text='button press test'
+2026-04-13 21:36:31 | INFO     | bootstrap | Logging initialized. File: C:\Users\denni\Documents\tgbot\logs\app.log
+2026-04-13 21:36:31 | WARNING  | root | Файл .env не найден. Использован doc_2026-04-13_18-55-02.env. Рекомендуется переименовать его в .env.
+2026-04-13 21:36:32 | INFO     | root | Bot started
+2026-04-13 21:36:32 | INFO     | aiogram.dispatcher | Start polling
+2026-04-13 21:36:32 | INFO     | aiogram.dispatcher | Run polling for bot @content1488bot id=8676184231 - 'Content Bot'
+2026-04-14 13:27:44 | INFO     | bootstrap | Logging initialized. File: C:\Users\denni\Documents\tgbot\logs\app.log
+2026-04-14 13:27:44 | WARNING  | root | Файл .env не найден. Использован doc_2026-04-13_18-55-02.env. Рекомендуется переименовать его в .env.
+2026-04-14 13:27:45 | INFO     | root | Bot started
+2026-04-14 13:27:45 | INFO     | aiogram.dispatcher | Start polling
+2026-04-14 13:27:45 | INFO     | aiogram.dispatcher | Run polling for bot @content1488bot id=8676184231 - 'Content Bot'
+2026-04-14 13:33:40 | INFO     | aiogram.dispatcher | Polling stopped
+2026-04-14 13:33:40 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-04-14 13:33:40 | WARNING  | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8676184231)
+2026-04-14 13:33:40 | INFO     | aiogram.dispatcher | Polling stopped for bot @content1488bot id=8676184231 - 'Content Bot'
